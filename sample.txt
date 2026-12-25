@@ -1,0 +1,4 @@
+100
+Lecture recording,80,10
+Practice exam,60,8
+Lab guide,40,7
